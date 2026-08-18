@@ -1,19 +1,15 @@
 {
- 
- 
- "files.encoding": "utf8",
- 
-   
- "files.insertFinalNewline": true,
- 
- "editor.insertSpaces": true,
- "editor.tabSize": 4,
-  
- "editor.rulers": [80],
-  
- 
- "files.autoSave": "afterDelay",
- "files.autoSaveDelay": 1000,
- 
- "C_Cpp.default.cppStandard": "c++17"
+    "C_Cpp.default.compilerPath": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+    "C_Cpp.default.cppStandard": "c++17",
+    "C_Cpp.default.cStandard": "c17",
+    "C_Cpp.default.intelliSenseMode": "windows-gcc-x64",
+
+    "files.autoSave": "afterDelay",
+
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+
+    "code-runner.runInTerminal": true,
+    "code-runner.executorMap": {
+        "cpp": "C:\\msys64\\ucrt64\\bin\\g++.exe -std=c++17 -g \"$fullFileName\" -o \"$dir\\$fileNameWithoutExt.exe\" && \"$dir\\$fileNameWithoutExt.exe\""
+    }
 }
